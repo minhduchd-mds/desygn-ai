@@ -131,7 +131,7 @@
     "highlight.js": "^11.11.1",
     "inngest": "^3.54.2",
     "jose": "^5.10.0",
-    "jszip": "^3.10.1",
+    "jszip": "^3.10.2",
     "marked": "^18.0.3",
     "marked-highlight": "^2.2.4",
     "openai": "^6.38.0",
